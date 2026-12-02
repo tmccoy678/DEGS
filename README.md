@@ -1,7 +1,5 @@
 # DEGS
 
-![DobeWorks and DEGS shared terminal interface](docs/figures/DobeWorks_UI.jpg)
-
 DEGS checks whether an engineering task's recorded evidence satisfies its governance rules and explains what is missing. It runs locally with Python 3.9 or later; no Python packages, model account, or API key are required.
 
 ## Try the gate
@@ -15,7 +13,7 @@ python3 -B bin/engineering-gate.py explain fixtures/tier2-missing-rollback-block
 
 The first example passes; the second blocks because recovery evidence is missing. Add `--json` for machine-readable output. `validate` checks a record's structure; `evaluate` and `explain` check readiness. A passing record does not authenticate its evidence, authorize work, or execute the task.
 
-For the blue terminal interface shown above, follow [DobeWorks's setup instructions](https://github.com/tmccoy678/DobeWorks#start-here). Both repositories share that one interface.
+For the blue terminal interface, follow [DobeWorks's setup instructions](https://github.com/tmccoy678/DobeWorks#start-here). Both repositories share that one interface.
 
 [Gate contract](ENGINEERING_GATE.md) · [Task template](templates/engineering-task.json) · [Numeric input policy](docs/numeric-input-policy.md)
 
